@@ -1,0 +1,18 @@
+
+<div class="container p-4">
+
+  <h1 class="text-center text-primary fw-bold">
+    Parent Component
+  </h1>
+
+  <app-child-component
+    (booking)="receiveData($event)"
+    [student]="studentDetails"
+    [pro]="Projects">
+  </app-child-component>
+
+  <div class="alert alert-success mt-4">
+    <h3>Hey Mule! Your Tickets: {{ message }}</h3>
+  </div>
+
+</div>
