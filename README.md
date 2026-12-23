@@ -1,26 +1,85 @@
-# FrontendApp
+# Frontend Applications
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.33.
+This repository contains frontend applications developed using Angular, TypeScript, HTML, and CSS as part of my frontend development learning journey.
 
-## Development server
+## Applications
 
-To start a local development server, run:
+### 1. FrontendApp
+
+My first Angular application, generated using Angular CLI version 21.2.33.
+
+**Technologies:**
+- Angular
+- TypeScript
+- HTML
+- CSS
+
+### 2. Employee Management System
+
+An Angular-based application designed to manage employee information with separate access for Admin and Employee users.
+
+**Features:**
+- User Login and Authentication
+- Role-Based Access Control
+- Admin Dashboard
+- Employee Dashboard
+- Employee List Management
+- Route Guards for Protected Pages
+- Unauthorized Access Handling
+- Reusable Components
+- Authentication and Employee Services
+- TypeScript Models
+
+**Technologies:**
+- Angular
+- TypeScript
+- HTML
+- CSS
+
+**Project Structure:**
+- Components
+- Services
+- Models
+- Guards
+
+---
+
+## Development Server – FrontendApp
+
+To start the local development server, navigate to the FrontendApp project folder and run:
 
 ```bash
+npm install
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open your browser and navigate to `http://localhost:4200/`.
 
-## Code scaffolding
+The application automatically reloads whenever you modify the source files.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Employee Management – Development Server
+
+Navigate to the Employee Management project folder:
+
+```bash
+cd Employee-Management
+npm install
+ng serve
+```
+
+Open `http://localhost:4200/` in your browser.
+
+## Code Scaffolding
+
+Angular CLI includes powerful code scaffolding tools.
+
+To generate a new component, run:
 
 ```bash
 ng generate component component-name
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+For a complete list of available schematics, run:
 
 ```bash
 ng generate --help
@@ -28,23 +87,23 @@ ng generate --help
 
 ## Building
 
-To build the project run:
+To build an Angular project, run:
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+This compiles the application and stores the build artifacts in the `dist/` directory. The production build optimizes the application for performance and speed.
 
-## Running unit tests
+## Running Unit Tests
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+To execute unit tests with the Vitest test runner, use:
 
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
+## Running End-to-End Tests
 
 For end-to-end (e2e) testing, run:
 
@@ -52,8 +111,18 @@ For end-to-end (e2e) testing, run:
 ng e2e
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your requirements.
 
 ## Additional Resources
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- [Angular Documentation](https://angular.dev/)
+- [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli)
+- [Vitest Documentation](https://vitest.dev/)
+
+## Author
+
+**Manasa Mule**
+
+B.Tech – Information Technology
+
+GitHub: [Manasa-Mule](https://github.com/Manasa-Mule)
