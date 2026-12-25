@@ -126,3 +126,42 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 B.Tech – Information Technology
 
 GitHub: [Manasa-Mule](https://github.com/Manasa-Mule)
+
+### 3. Marks System
+
+An Angular-based application designed to manage student details, courses, and academic marks with reusable components, custom directives, and pipes.
+
+**Features:**
+- Student Details Management
+- Student List Display
+- Course Information Management
+- Student and Course Models
+- Custom Directives
+- Custom Pipes
+- Reusable Angular Components
+- TypeScript Interfaces and Types
+
+**Technologies:**
+- Angular
+- TypeScript
+- HTML
+- CSS
+
+**Project Structure:**
+- Components
+- Models
+- Directives
+- Pipes
+- Types
+
+**Development Server – Marks System**
+
+Navigate to the Marks System project folder:
+
+```bash
+cd marks-system
+npm install
+ng serve
+```
+
+Open your browser and navigate to `http://localhost:4200/`.
