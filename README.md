@@ -165,3 +165,62 @@ ng serve
 ```
 
 Open your browser and navigate to `http://localhost:4200/`.
+
+### 4. Ecommerce Application
+
+An Angular-based Ecommerce Application designed to provide an online shopping experience with product management, user authentication, and shopping cart functionality.
+
+**Features:**
+- User Registration
+- User Login
+- Product Listing
+- Product Details
+- Product Management
+- Shopping Cart
+- Add to Cart
+- About Page
+- Contact Page
+- Dashboard Navigation
+- Reusable Angular Components
+- Angular Routing
+
+**Technologies:**
+- Angular
+- TypeScript
+- HTML
+- CSS
+
+**Project Structure:**
+- Components
+- Pages
+- Models
+- Types
+- Routing
+
+**Development Server – Ecommerce Application**
+
+Navigate to the Ecommerce project folder:
+
+```bash
+cd ecommerce
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+ng serve
+```
+
+Open your browser and navigate to:
+
+```text
+http://localhost:4200/
+```
+
+The application will automatically reload whenever you modify the source files.
